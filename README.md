@@ -120,7 +120,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
 
 ---
 
-## Key Deliverables & Analytical Wins
+## 🚀 Key Deliverables & Analytical Wins
 * Mapped critical operational pathways, discovering that nearly 55.6% of incoming ER transactions faced operational processing delays.
 * Isolated departmental bottlenecks, identifying General Practice as the single largest referral strain on emergency staff.
 * Created a clean, recruiter-friendly interactive executive interface to track real-time changes across Patient Satisfaction, Wait Times, and Admission Flags.
