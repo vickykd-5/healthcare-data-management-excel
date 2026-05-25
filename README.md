@@ -2,19 +2,19 @@
 
 ## 📑 Table of Contents
 
-- [Project Overview](#project-overview)
+- [Project Overview](#-project-overview)
 - [Business Problem](#business-problem)
 - [Key Objectives](#key-objectives)
-- [Dataset Information](#dataset-information)
-- [Tools \& Technologies Used](#tools--technologies-used)
-- [Data Cleaning \& Transformation Process](#data-cleaning--transformation-process)
-- [Data Analysis \& Dashboard Architecture](#data-analysis--dashboard-architecture)
-- [Key Operational Insights](#key-operational-insights)
-- [Strategic Business Recommendations](#strategic-busiess-recommendations)
-- [Dashboard Preview](#dashboard-preview)
-- [How to Use \& Explore](#how-to-use--explore)
-- [Key Deliverables \& Analytical Wins:](#key-deliverables--analytical-wins)
-- [Author \& Contact](#author--contact)
+- [Dataset Information](#-dataset-information)
+- [Tools \& Technologies Used](#-tools--technologies-used)
+- [Data Cleaning \& Transformation Process](#-data-cleaning--transformation-process)
+- [Data Analysis \& Dashboard Architecture](#-data-analysis--dashboard-architecture)
+- [Key Operational Insights](#-key-operational-insights)
+- [Strategic Business Recommendations](#-strategic-busiess-recommendations)
+- [Dashboard Preview](#-dashboard-preview)
+- [How to Use \& Explore](#-how-to-use--explore)
+- [Key Deliverables \& Analytical Wins:](#-key-deliverables--analytical-wins)
+- [Author \& Contact](#-author--contact)
 
 ### 📊 Project Overview
 This project delivers a comprehensive, interactive healthcare operations dashboard designed to monitor, analyze, and optimize Emergency Room performance. By integrating raw admission records with structured temporal tracking, this data analytics solution transforms operational logs into actionable clinical insights. 
@@ -103,7 +103,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
 
 ## 🖼️ Dashboard Preview
 
-![Dashboard Screenshot](screenshots/dashboard.png)
+![Dashboard Screenshot](Images/Emergency Room (ER) Operations & Patient Experience Analytics Final Dashboard.jpg)
 
 ---
 
