@@ -2,21 +2,21 @@
 
 ## 📑 Table of Contents
 
-- [Project Overview](#project-overview)
+- [Project Overview](#-project-overview)
 - [Business Problem](#business-problem)
 - [Key Objectives](#key-objectives)
-- [Dataset Information](#dataset-information)
-- [Tools \& Technologies Used](#tools--technologies-used)
-- [Data Cleaning \& Transformation Process](#data-cleaning--transformation-process)
-- [Data Analysis \& Dashboard Architecture](#data-analysis--dashboard-architecture)
-- [Key Operational Insights](#key-operational-insights)
-- [Strategic Business Recommendations](#strategic-busiess-recommendations)
-- [Dashboard Preview](#dashboard-preview)
-- [How to Use \& Explore](#how-to-use--explore)
-- [Key Deliverables \& Analytical Wins:](#key-deliverables--analytical-wins)
-- [Author \& Contact](#author--contact)
+- [Dataset Information](#-dataset-information)
+- [Tools & Technologies Used](#️-tools--technologies-used)
+- [Data Cleaning & Transformation Process](#-data-cleaning--transformation-process)
+- [Data Analysis & Dashboard Architecture](#-data-analysis--dashboard-architecture)
+- [Key Operational Insights](#-key-operational-insights)
+- [Strategic Business Recommendations](#-strategic-business-recommendations)
+- [Dashboard Preview](#️-dashboard-preview)
+- [How to Use & Explore](#️-how-to-use--explore)
+- [Key Deliverables & Analytical Wins](#-key-deliverables--analytical-wins)
+- [Author & Contact](#-author--contact)
 
-## 📊 Project Overview
+### 📊 Project Overview
 This project delivers a comprehensive, interactive healthcare operations dashboard designed to monitor, analyze, and optimize Emergency Room performance. By integrating raw admission records with structured temporal tracking, this data analytics solution transforms operational logs into actionable clinical insights. 
 
 ### Business Problem
@@ -103,7 +103,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
 
 ## 🖼️ Dashboard Preview
 
-![Dashboard Screenshot](screenshots/dashboard.png)
+![Dashboard Screenshot](Images/Emergency_Room_(ER)_Operations_&_Patient_Experience_Analytics_Final_Dashboard.jpg)
 
 ---
 
@@ -111,7 +111,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
 
 1.  Clone this repository to your local machine:
     ```bash
-    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+    git clone https://github.com/vickykd-5/healthcare-data-management-excel.git
     ```
 2.  Open the `Dashboard.xlsx` workbook using **Microsoft Excel 2016 or newer**.
 3.  Ensure you **Enable Macros / Active Content** if prompted, to allow internal relationships to process.
@@ -120,7 +120,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
 
 ---
 
-## Key Deliverables & Analytical Wins:
+## 🚀 Key Deliverables & Analytical Wins
 * Mapped critical operational pathways, discovering that nearly 55.6% of incoming ER transactions faced operational processing delays.
 * Isolated departmental bottlenecks, identifying General Practice as the single largest referral strain on emergency staff.
 * Created a clean, recruiter-friendly interactive executive interface to track real-time changes across Patient Satisfaction, Wait Times, and Admission Flags.
