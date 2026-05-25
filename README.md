@@ -6,15 +6,15 @@
 - [Business Problem](#business-problem)
 - [Key Objectives](#key-objectives)
 - [Dataset Information](#-dataset-information)
-- [Tools \& Technologies Used](#-tools--technologies-used)
-- [Data Cleaning \& Transformation Process](#-data-cleaning--transformation-process)
-- [Data Analysis \& Dashboard Architecture](#-data-analysis--dashboard-architecture)
+- [Tools & Technologies Used](#️-tools--technologies-used)
+- [Data Cleaning & Transformation Process](#-data-cleaning--transformation-process)
+- [Data Analysis & Dashboard Architecture](#-data-analysis--dashboard-architecture)
 - [Key Operational Insights](#-key-operational-insights)
-- [Strategic Business Recommendations](#-strategic-busiess-recommendations)
-- [Dashboard Preview](#-dashboard-preview)
-- [How to Use \& Explore](#-how-to-use--explore)
-- [Key Deliverables \& Analytical Wins:](#-key-deliverables--analytical-wins)
-- [Author \& Contact](#-author--contact)
+- [Strategic Business Recommendations](#-strategic-business-recommendations)
+- [Dashboard Preview](#️-dashboard-preview)
+- [How to Use & Explore](#️-how-to-use--explore)
+- [Key Deliverables & Analytical Wins](#-key-deliverables--analytical-wins)
+- [Author & Contact](#-author--contact)
 
 ### 📊 Project Overview
 This project delivers a comprehensive, interactive healthcare operations dashboard designed to monitor, analyze, and optimize Emergency Room performance. By integrating raw admission records with structured temporal tracking, this data analytics solution transforms operational logs into actionable clinical insights. 
@@ -120,7 +120,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
 
 ---
 
-## Key Deliverables & Analytical Wins:
+## Key Deliverables & Analytical Wins
 * Mapped critical operational pathways, discovering that nearly 55.6% of incoming ER transactions faced operational processing delays.
 * Isolated departmental bottlenecks, identifying General Practice as the single largest referral strain on emergency staff.
 * Created a clean, recruiter-friendly interactive executive interface to track real-time changes across Patient Satisfaction, Wait Times, and Admission Flags.
