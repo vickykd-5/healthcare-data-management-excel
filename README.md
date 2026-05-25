@@ -111,7 +111,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
 
 1.  Clone this repository to your local machine:
     ```bash
-    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+    git clone https://github.com/vickykd-5/healthcare-data-management-excel.git
     ```
 2.  Open the `Dashboard.xlsx` workbook using **Microsoft Excel 2016 or newer**.
 3.  Ensure you **Enable Macros / Active Content** if prompted, to allow internal relationships to process.
