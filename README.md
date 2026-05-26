@@ -113,7 +113,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
     ```bash
     git clone https://github.com/vickykd-5/healthcare-data-management-excel.git
     ```
-2.  Open the `Dashboard.xlsx` workbook using **Microsoft Excel 2016 or newer**.
+2.  Open the `ER Ops & patient Experience Analytics Dashboard.xlsx` workbook using **Microsoft Excel 2016 or newer**.
 3.  Ensure you **Enable Macros / Active Content** if prompted, to allow internal relationships to process.
 4.  Navigate to the main **Dashboard** sheet to interact with operational toggles.
 5.  To refresh the analytical pipeline after inspecting or altering data within the `Hospital Data Management` sheet, go to the **Data** tab in the Excel ribbon and click **Refresh All**.
