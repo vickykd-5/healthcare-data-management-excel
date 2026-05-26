@@ -103,7 +103,7 @@ The front-end user interface is structured cleanly to maximize executive scannab
 
 ## 🖼️ Dashboard Preview
 
-![Dashboard Screenshot](Images/Emergency_Room_(ER)_Operations_&_Patient_Experience_Analytics_Final_Dashboard.jpg)
+![Dashboard Screenshot](Images/Emergency_Room_(ER)_Operations_&_Patient_Experience_Analytics_Final_Dashboard.JPG)
 
 ---
 
