@@ -133,10 +133,8 @@ This project highlights the massive impact that structured data cleaning, modeli
 
 📧 Email: vivekkdeore001@gmail.com
 
-🔗 LinkedIn: https://linkedin.com/in/your-profile
+🔗 LinkedIn: https://linkedin.com/in/vivekkdeore
 
-🔗 GitHub: https://github.com/yourusername
-
-Check out the full repository here: [Insert GitHub Link]
+🔗 GitHub: https://github.com/vickykd-5
 
 #DataAnalytics #HealthcareAnalytics #ExcelDashboards #OperationsManagement #DataVisualization #KPI #BusinessIntelligence
